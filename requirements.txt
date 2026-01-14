@@ -1,0 +1,22 @@
+# LangGraph (Jan 2026)
+langgraph>=0.3.0
+langchain>=0.3.15
+langchain-openai>=0.3.0
+
+# OpenTelemetry
+opentelemetry-api>=1.30.0
+opentelemetry-sdk>=1.30.0
+opentelemetry-exporter-otlp>=1.30.0
+opentelemetry-instrumentation-langchain>=0.30.0
+
+# Cloud CLIs (for tool execution)
+boto3>=1.35.0
+google-cloud-container>=2.50.0
+azure-mgmt-containerservice>=30.0.0
+
+# Infrastructure
+python-terraform>=0.10.1
+
+# API
+fastapi>=0.115.0
+uvicorn>=0.34.0
